@@ -1,0 +1,87 @@
+{
+  "settings": {
+    "name": "Sai Krupa Academy",
+    "rating": 5.0,
+    "totalReviews": 73,
+    "address": "22e, 7th Ave, Banu Nagar, Pudur, Ambattur, Chennai, Tamil Nadu 600053",
+    "plusCode": "45M5+MM Chennai, Tamil Nadu",
+    "phone": "084383 87856",
+    "hoursSummary": "Opens 4 PM Sat · Closes 9 PM",
+    "weeklyHours": [],
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sai+Krupa+Academy+22e+7th+Ave+Banu+Nagar+Pudur+Ambattur+Chennai+600053"
+  },
+  "programs": [
+    {
+      "id": 1,
+      "title": "School Subject Tuition / Coaching",
+      "category": "School Tuition",
+      "description": null,
+      "ageGroup": null,
+      "schedule": null,
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "title": "Hindi Classes",
+      "category": "Hindi",
+      "description": null,
+      "ageGroup": null,
+      "schedule": null,
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "title": "Abacus Classes",
+      "category": "Abacus",
+      "description": null,
+      "ageGroup": null,
+      "schedule": null,
+      "isActive": true
+    },
+    {
+      "id": 4,
+      "title": "Playschool",
+      "category": "Playschool",
+      "description": null,
+      "ageGroup": null,
+      "schedule": null,
+      "isActive": true
+    },
+    {
+      "id": 5,
+      "title": "Activity-Based Classes",
+      "category": "Activity-Based",
+      "description": null,
+      "ageGroup": null,
+      "schedule": null,
+      "isActive": true
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "authorName": "Anu",
+      "rating": 5,
+      "text": "Best coaching for students. My son is scoring well in his school subjects. And their hindi classes and Abacus classes also provide best service. And their playschool I joined my sister son also. Great support from management. Best for other activity based classes also.",
+      "ownerReply": "Thank you so much mam for your review",
+      "isFeatured": true
+    },
+    {
+      "id": 2,
+      "authorName": "Mega chocky",
+      "rating": 5,
+      "text": "The learning environment is friendly and motivating, which really helps build confidence. Regular tests and feedback sessions keep students on track and help improve performance consistently.",
+      "ownerReply": null,
+      "isFeatured": true
+    },
+    {
+      "id": 3,
+      "authorName": "Dhanesh Kumar",
+      "rating": 5,
+      "text": "I like the quality of the center, it is clean and classrooms look like a lot of fun. Teachers in one of the classrooms answered all my questions and concerns with a smile on their face. It was a very friendly safe, nurturing and academically enhanced environment.",
+      "ownerReply": null,
+      "isFeatured": true
+    }
+  ],
+  "announcements": []
+}
